@@ -59,16 +59,19 @@
 <details><summary>¿Podemos hacerlo desde otro país?</summary><p>Sí. Las entrevistas pueden hacerse por videollamada. Podemos acordar entrevistas en español o portugués y conversar sobre una entrega en español o en inglés.</p></details>
 </div></div></section>
 <section class="section dark" id="contacto"><div class="wrap split"><div><p class="label">Contacto</p><h2>¿Qué historia querés conservar?</h2><p>Contanos de quién es la historia, qué te gustaría hacer con ella y si hay una fecha importante en mente. Con eso podemos organizar una primera conversación.</p><a class="quiet" href="mailto:javiersinay@gmail.com">Escribinos por correo</a></div>
-<form class="contact-form" id="consulta">
+<form class="contact-form" action="https://formsubmit.co/javiersinay@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="Nueva consulta desde Libros de familia">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_next" value="https://javiersi-ul.github.io/librosdefamilia/#contacto">
 <label for="nombre">Tu nombre</label><input id="nombre" name="nombre" autocomplete="name" required maxlength="100">
+<label for="email">Tu correo electrónico</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="120">
 <label for="servicio">Qué te interesa</label><select id="servicio" name="servicio"><option>Libro por encargo</option><option>Retrato breve</option><option>Acompañamiento editorial</option><option>Quiero conversar sobre las opciones</option></select>
 <label for="historia">Contanos un poco sobre el proyecto</label><textarea id="historia" name="historia" required maxlength="1800"></textarea>
-<p class="small">El botón abre un borrador en tu aplicación de correo para que puedas revisarlo y enviarlo.</p>
-<button class="button light" type="submit">Abrir borrador de correo</button>
+<button class="button light" type="submit">Enviar consulta</button>
 <noscript><p>También podés usar el enlace «Escribinos por correo».</p></noscript>
 </form></div></section>
 </main>
-<footer><div class="wrap"><span>Libros de familia</span><div class="font-control" id="tipografias"><label for="font-preview">Tipografía de los títulos</label><select id="font-preview"><option>Fraunces</option><option>Bodoni Moda</option><option>Cormorant Garamond</option><option>Eczar</option><option>Lora</option><option>DM Sans</option><option>Inter</option><option>IBM Plex Sans</option><option>Jost</option><option>Manrope</option><option>Space Grotesk</option><option>Barlow Condensed</option></select></div><a class="quiet" href="#inicio">Volver arriba</a></div></footer>
+<footer><div class="wrap"><span>Libros de familia</span><a class="quiet" href="#inicio">Volver arriba</a></div></footer>
 <script src="./js/main.js" defer></script>
 </body>
 </html>
